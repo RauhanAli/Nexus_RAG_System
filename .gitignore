@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+backend/data/
+
+# Node / Next
+node_modules/
+.next/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+frontend/.shot.mjs
