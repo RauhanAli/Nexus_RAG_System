@@ -4,6 +4,8 @@ NEXUS is a retrieval-augmented generation (RAG) platform that treats **retrieval
 
 The demo workspace uses **Meridian Technologies**, a fictional logistics-software company. Every number shown in the demo comes from a real evaluation run against that corpus. Nothing is hard-coded.
 
+**Live demo:** https://nexus-rag-three.vercel.app. Use the one-click persona buttons on the sign-in page. The API is hosted on demand, so if the page says the API is unreachable, it is offline at the moment.
+
 **Stack:** FastAPI · PostgreSQL 16 + pgvector · Celery + Redis · OpenTelemetry · local ONNX models (bge-small, MiniLM cross-encoder) · Next.js 16 · React 19 · TanStack Query · Tailwind · Playwright · Docker Compose
 
 ![Search Playground: a cited answer with the full retrieval trace](docs/screenshots/search-playground.png)
